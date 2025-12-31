@@ -24,7 +24,7 @@
     "ejs": "^2.6.2",
     "mailgun-js": "^0.22.0",
     "node-fetch": "^2.6.0",
-    "node-telegram-bot-api": "^0.30.0",
+    "node-telegram-bot-api": "^0.67.0",
     "pg": "^7.12.1",
     "sequelize": "^4.44.3"
   },
@@ -42,7 +42,7 @@
     "eslint-plugin-jsx-a11y": "^6.2.3",
     "eslint-plugin-react": "^7.14.3",
     "nyc": "^14.1.1",
-    "tap": "^14.6.1",
+    "tap": "^21.5.0",
     "tape": "^4.11.0"
   }
 }
