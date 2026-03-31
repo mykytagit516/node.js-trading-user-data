@@ -16,7 +16,7 @@
     "@bct/b-logger": "git+ssh://git@gitlab.com/cgblockchain-backend/bct/bct-b-logger",
     "@bct/bct-crypto": "git+ssh://git@gitlab.com/cgblockchain-backend/bct/bct-pkg-crypto",
     "@bct/trading-zoo-node-models": "git+ssh://git@gitlab.com/cgblockchain-backend/trading/trading-zoo-node-models",
-    "amqplib": "^0.5.3",
+    "amqplib": "^0.10.9",
     "bct-app": "git+ssh://git@gitlab.com/cgblockchain-backend/bct/bct-app.git",
     "bluebird": "^3.5.5",
     "bunyan": "^1.8.12",
